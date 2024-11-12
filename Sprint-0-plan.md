@@ -1,4 +1,4 @@
-## Design Document
+# Design Document
 * System Problem Domain & Context - Hamin
 * Target Audience & Persona - Anan
 * System Requirements - all
@@ -7,10 +7,14 @@
 * Entity Relationship Diagram - Bogdan
 * Architectural Component Diagram - Freddy
 
-# Monday: Introduction
+## Monday
+Introduction
 
-# Tuesday: Set up
+## Tuesday
+Set up
 
-# Wendsday: Finishing
+## Wendsday
+Finishing
 
-# Thursday: Prepare for demo
+## Thursday
+Prepare for demo
