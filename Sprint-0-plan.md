@@ -7,14 +7,8 @@
 * Entity Relationship Diagram - Bogdan
 * Architectural Component Diagram - Freddy
 
-## Monday
-Introduction
-
-## Tuesday
-Set up and start
-
-## Wendsday
-Finish everything
-
-## Thursday
-Prepare for demo
+## Sprint 0
+* Monday: Introduction
+* Tuesday: Set up and start
+* Wendsday: Finish everything
+* Thursday: Prepare for demo
