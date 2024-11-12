@@ -7,7 +7,7 @@
 * Entity Relationship Diagram - Bogdan
 * Architectural Component Diagram - Freddy
 
-## Sprint 0
+## Sprint 0: Nov 11 - 14
 * Monday: Introduction
 * Tuesday: Set up and start
 * Wendsday: Finish everything
