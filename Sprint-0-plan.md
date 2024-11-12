@@ -11,10 +11,10 @@
 Introduction
 
 ## Tuesday
-Set up
+Set up and start
 
 ## Wendsday
-Finishing
+Finish everything
 
 ## Thursday
 Prepare for demo
