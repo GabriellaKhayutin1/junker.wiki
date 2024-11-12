@@ -1,11 +1,11 @@
-# Design Document
-* System Problem Domain & Context - Hamin
-* Target Audience & Persona - Anan
-* System Requirements - all
-* High Fidelity Prototype - Tristan & Freddy
-* Use Case Diagram - Gabriella
-* Entity Relationship Diagram - Bogdan
-* Architectural Component Diagram - Freddy
+## Design Document
+1. System Problem Domain & Context - Hamin
+2. Target Audience & Persona - Anan
+3. System Requirements - all
+4. High Fidelity Prototype - Tristan & Freddy
+5. Use Case Diagram - Gabriella
+6. Entity Relationship Diagram - Bogdan
+7. Architectural Component Diagram - Freddy
 
 ## Sprint 0: Nov 11 - 14
 * Monday: Introduction
