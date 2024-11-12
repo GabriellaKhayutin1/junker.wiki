@@ -1,14 +1,16 @@
-# Monday: start
+## Design Document
+* System Problem Domain & Context - Hamin
+* Target Audience & Persona - Anan
+* System Requirements - all
+* High Fidelity Prototype - Tristan & Freddy
+* Use Case Diagram - Gabriella
+* Entity Relationship Diagram - Bogdan
+* Architectural Component Diagram - Freddy
 
-# Tuesday:
-* Tristan - 
-* Anan -
-* Gabriella -
-* Fredi -
-* Hamin -
+# Monday: Introduction
 
-# Wendsday:
+# Tuesday: Set up
 
-# Thursday:
+# Wendsday: Finishing
 
-# Friday:
+# Thursday: Prepare for demo
